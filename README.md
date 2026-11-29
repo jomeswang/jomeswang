@@ -12,11 +12,11 @@ I build web apps, automation workflows, and AI-driven product experiments. Latel
 
 | Metric | Value |
 | --- | --- |
-| Merged PRs | **284** |
-| Additions / Deletions | **+115,058 / -30,275** |
-| Authored commits | **452** |
-| Window | **Oct 30, 2026 - Nov 28, 2026** |
-| Last updated | **Nov 28, 2026, 16:53 Asia/Shanghai** |
+| Merged PRs | **273** |
+| Additions / Deletions | **+114,247 / -28,854** |
+| Authored commits | **441** |
+| Window | **Oct 31, 2026 - Nov 29, 2026** |
+| Last updated | **Nov 29, 2026, 16:42 Asia/Shanghai** |
 
 These stats cover **repositories visible to the token**. When the PROFILE_STATS_TOKEN secret is configured in this repo, that includes private and organization repositories the token can read.
 
